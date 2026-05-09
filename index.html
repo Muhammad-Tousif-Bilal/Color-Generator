@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Color Generator</title>
+
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <main>
+      <header><h1>Random Color Generator + Palette</h1></header>
+
+      <section id="sec1">
+        <div class="genBox">
+          <div class="display">#87CEEB</div>
+
+          <button id="colorbtn" title="Generate HEX Code">
+            Generate Random Color
+          </button>
+          <button id="copybtn" title="Copy">Copy</button>
+        </div>
+      </section>
+      <section id="sec2">
+        <div class="historyBox">
+          <h3>History: Last 5 Colors</h3>
+          <div class="boxes"></div>
+        </div>
+
+        <div class="gradientBox">
+          <h3>Gradient Box</h3>
+          <div class="grdbox"></div>
+          <button id="grdbtn">Generate Gradient Color</button>
+        </div>
+      </section>
+      <button id="dwnldbtn">Download Palette</button>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
